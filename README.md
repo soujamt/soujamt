@@ -1,12 +1,17 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Jamt Mendoza — Laravel Developer" width="100%"/>
+<img src="./assets/banner.svg" alt="Jamt Mendoza — Full-Stack Developer: Laravel, PHP, React, TypeScript, Python, Java, Angular, Docker" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FF2D20&center=true&vCenter=true&width=720&lines=Laravel+Developer+desde+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA;Sistemas+universitarios+que+s%C3%AD+funcionan;Admisi%C3%B3n+%E2%80%A2+Matr%C3%ADcula+%E2%80%A2+Posgrado+%E2%80%A2+Gesti%C3%B3n;Inertia+%2B+React+%E2%80%A2+Livewire+%2B+Flux+%E2%80%A2+mucho+caf%C3%A9+%E2%98%95;php+artisan+serve+--forever" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=00F0FF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+desde+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA;PHP+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+SQL;Sistemas+universitarios+que+s%C3%AD+funcionan;Admisi%C3%B3n+%E2%80%A2+Matr%C3%ADcula+%E2%80%A2+Posgrado+%E2%80%A2+Gesti%C3%B3n;Inertia+%2B+React+%E2%80%A2+Livewire+%2B+Flux+%E2%80%A2+mucho+caf%C3%A9+%E2%98%95;while+(true)+%7B+cafe()%3B+codigo()%3B+%7D"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+desde+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA;PHP+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+SQL;Sistemas+universitarios+que+s%C3%AD+funcionan;Admisi%C3%B3n+%E2%80%A2+Matr%C3%ADcula+%E2%80%A2+Posgrado+%E2%80%A2+Gesti%C3%B3n;Inertia+%2B+React+%E2%80%A2+Livewire+%2B+Flux+%E2%80%A2+mucho+caf%C3%A9+%E2%98%95;while+(true)+%7B+cafe()%3B+codigo()%3B+%7D" alt="Full-Stack Developer desde Perú"/>
+</picture>
+</a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=soujamt&label=VISITAS&color=FF2D20&style=for-the-badge" alt="visitas"/>
-  <a href="https://github.com/soujamt?tab=followers"><img src="https://img.shields.io/github/followers/soujamt?label=SEGUIDORES&style=for-the-badge&color=0b0b10&labelColor=FF2D20" alt="seguidores"/></a>
+  <img src="https://komarev.com/ghpvc/?username=soujamt&label=VISITAS&color=FF0055&style=for-the-badge" alt="visitas"/>
+  <a href="https://github.com/soujamt?tab=followers"><img src="https://img.shields.io/github/followers/soujamt?label=SEGUIDORES&style=for-the-badge&color=0b0b10&labelColor=7C3AED" alt="seguidores"/></a>
   <img src="https://img.shields.io/badge/HIREABLE-S%C3%8D-28c840?style=for-the-badge&labelColor=0b0b10" alt="hireable"/>
 </p>
 
@@ -16,36 +21,7 @@
 
 ## `$ whoami`
 
-```php
-<?php
-
-namespace App\Models;
-
-use Illuminate\Foundation\Developer;
-
-class Jamt extends Developer
-{
-    protected string $location = 'Perú 🇵🇪';
-
-    protected array $stack = [
-        'backend'  => ['PHP', 'Laravel', 'Livewire', 'Flux', 'Inertia', 'Java', 'Python'],
-        'frontend' => ['React', 'TypeScript', 'Tailwind', 'Blade', 'Alpine.js', 'Angular'],
-        'data'     => ['MySQL', 'PostgreSQL'],
-        'tools'    => ['Git', 'Docker', 'Vite', 'DomPDF', 'Simple QrCode'],
-    ];
-
-    protected array $focus = [
-        'Sistemas académicos: admisión, matrícula, posgrado, grados y títulos',
-        'Gestión documental y trámites digitales',
-        'Dashboards, reportes en PDF y códigos QR que no fallan',
-    ];
-
-    public function motto(): string
-    {
-        return 'Si se puede hacer con un formulario en papel, se puede hacer mejor en Laravel.';
-    }
-}
-```
+<img src="./assets/whoami.svg" alt="whoami de Jamt Mendoza escrito en PHP, TypeScript, Python y Java" width="100%"/>
 
 ---
 
@@ -53,11 +29,14 @@ class Jamt extends Developer
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,react,ts,tailwind,vite,js,alpinejs,angular,html&perline=10" alt="frontend & backend"/>
+<sub><b>LENGUAJES</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=php,ts,js,python,java,html,css,bash" alt="lenguajes"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,linux,git,github,githubactions,vscode,npm,bash&perline=10" alt="infra & tools"/>
+<sub><b>FRAMEWORKS</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=laravel,react,angular,spring,tailwind,vite,alpinejs" alt="frameworks"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=java,spring,python,androidstudio,css&perline=10" alt="otros"/>
+<sub><b>DATOS, INFRA Y HERRAMIENTAS</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,linux,git,github,githubactions,vscode,npm,androidstudio" alt="datos, infra y herramientas"/>
 
 </div>
 
@@ -128,8 +107,7 @@ class Jamt extends Developer
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=soujamt&theme=dark&background=0b0b10&ring=FF2D20&fire=FF2D20&currStreakLabel=FF2D20&sideLabels=F5F5F7&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=8B8B99&stroke=2a0a0c&border=FF2D20&border_radius=14&locale=es" alt="racha" width="70%"/>
-
+<img src="https://streak-stats.demolab.com?user=soujamt&theme=dark&background=0b0b10&ring=FF0055&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=F5F5F7&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=8B8B99&stroke=7C3AED&border=7C3AED&border_radius=14&locale=es" alt="racha" width="70%"/>
 
 </div>
 
@@ -152,11 +130,11 @@ class Jamt extends Developer
 <div align="center">
 
 ```bash
-$ php artisan inspire
+$ git commit -m "gracias por la visita 🤘"
 ```
 
-> *"Hecho con Laravel, café y terquedad desde Perú."* ☕🇵🇪
+> *"Hecho con PHP, TypeScript, Python, Java, café y terquedad desde Perú."* ☕🇵🇪
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b10,50:2a0a0c,100:FF2D20&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b10,35:7C3AED,70:FF0055,100:00F0FF&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
