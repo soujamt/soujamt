@@ -130,9 +130,6 @@ class Jamt extends Developer
 
 <img src="https://streak-stats.demolab.com?user=soujamt&theme=dark&background=0b0b10&ring=FF2D20&fire=FF2D20&currStreakLabel=FF2D20&sideLabels=F5F5F7&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=8B8B99&stroke=2a0a0c&border=FF2D20&border_radius=14&locale=es" alt="racha" width="70%"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soujamt&bg_color=0b0b10&color=F5F5F7&line=FF2D20&point=FFFFFF&area=true&area_color=FF2D20&hide_border=false&border_color=2a0a0c&radius=14&custom_title=Actividad%20en%20los%20%C3%BAltimos%2030%20d%C3%ADas" alt="actividad" width="100%"/>
 
 </div>
 
