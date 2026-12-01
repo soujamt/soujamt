@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Jamt Mendoza — Laravel Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="0.55" stop-color="#14070a"/>
+      <stop offset="1" stop-color="#2a0a0c"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF2D20"/>
+      <stop offset="0.5" stop-color="#ff6a3d"/>
+      <stop offset="1" stop-color="#FF2D20"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#FF2D20" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF2D20" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .name   { font: 900 84px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -2px; }
+    .mono   { font: 600 20px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .small  { font: 500 15px 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .tag    { font: 700 14px 'SFMono-Regular', Menlo, Consolas, monospace; letter-spacing: 3px; }
+
+    .glitch-a { animation: ga 3.2s infinite steps(1); }
+    .glitch-b { animation: gb 3.2s infinite steps(1); }
+    @keyframes ga { 0%,88%,100%{transform:translate(0,0);opacity:0} 89%{transform:translate(-5px,2px);opacity:.85} 91%{transform:translate(4px,-2px);opacity:.85} 93%{opacity:0} }
+    @keyframes gb { 0%,88%,100%{transform:translate(0,0);opacity:0} 90%{transform:translate(5px,-1px);opacity:.85} 92%{transform:translate(-3px,2px);opacity:.85} 94%{opacity:0} }
+
+    .scan   { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(400px); } }
+
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .type   { clip-path: inset(0 100% 0 0); animation: type 7s steps(35) infinite; }
+    @keyframes type { 0%{clip-path:inset(0 100% 0 0)} 40%,85%{clip-path:inset(0 0 0 0)} 100%{clip-path:inset(0 100% 0 0)} }
+
+    .spin   { transform-origin: 985px 180px; animation: spin 24s linear infinite; }
+    .spin-r { transform-origin: 985px 180px; animation: spin 36s linear infinite reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .pulse  { transform-origin: 985px 180px; animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{transform:scale(1);opacity:.9} 50%{transform:scale(1.06);opacity:1} }
+
+    .float  { animation: float 5s ease-in-out infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+
+    .bar    { animation: bar 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes bar { 0%,100%{transform:scaleY(.35)} 50%{transform:scaleY(1)} }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glow)"/>
+
+    <!-- scanline -->
+    <rect class="scan" x="0" y="0" width="1200" height="40" fill="#FF2D20" opacity="0.06"/>
+
+    <!-- top bar -->
+    <circle cx="34" cy="30" r="7" fill="#ff5f57"/>
+    <circle cx="58" cy="30" r="7" fill="#febc2e"/>
+    <circle cx="82" cy="30" r="7" fill="#28c840"/>
+    <text x="110" y="35" class="small" fill="#8b8b99">~/soujamt — zsh</text>
+    <text x="1166" y="35" class="tag" fill="#FF2D20" text-anchor="end">PERÚ · UTC−5</text>
+
+    <!-- label -->
+    <rect x="60" y="78" width="214" height="30" rx="15" fill="#FF2D20" fill-opacity="0.12" stroke="#FF2D20" stroke-opacity="0.6"/>
+    <circle cx="80" cy="93" r="5" fill="#28c840"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="94" y="98" class="tag" fill="#ffb4ae">OPEN TO WORK</text>
+
+    <!-- name w/ glitch -->
+    <g>
+      <text x="56" y="196" class="name glitch-a" fill="#00f0ff">JAMT MENDOZA</text>
+      <text x="56" y="196" class="name glitch-b" fill="#FF2D20">JAMT MENDOZA</text>
+      <text x="56" y="196" class="name" fill="#f5f5f7">JAMT <tspan fill="url(#red)">MENDOZA</tspan></text>
+    </g>
+
+    <!-- terminal line -->
+    <text x="60" y="246" class="mono" fill="#FF2D20">❯</text>
+    <g class="type">
+      <text x="84" y="246" class="mono" fill="#e6e6ea">php artisan make:something --brutal</text>
+    </g>
+    <rect class="cursor" x="512" y="230" width="11" height="22" fill="#FF2D20"/>
+
+    <!-- stack chips -->
+    <g class="small" font-weight="700">
+      <rect x="60"  y="280" width="98"  height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="109" y="302" text-anchor="middle" fill="#FF2D20">Laravel</text>
+      <rect x="168" y="280" width="70"  height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="203" y="302" text-anchor="middle" fill="#a3a8f0">PHP</text>
+      <rect x="248" y="280" width="110" height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="303" y="302" text-anchor="middle" fill="#61dafb">React</text>
+      <rect x="368" y="280" width="118" height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="427" y="302" text-anchor="middle" fill="#3178c6">TypeScript</text>
+      <rect x="496" y="280" width="92"  height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="542" y="302" text-anchor="middle" fill="#38bdf8">Tailwind</text>
+      <rect x="598" y="280" width="78"  height="34" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="637" y="302" text-anchor="middle" fill="#4479a1">MySQL</text>
+    </g>
+
+    <!-- right emblem -->
+    <g class="float">
+      <circle class="spin"   cx="985" cy="180" r="128" fill="none" stroke="#FF2D20" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 14"/>
+      <circle class="spin-r" cx="985" cy="180" r="104" fill="none" stroke="#FF2D20" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="60 20 8 20"/>
+      <circle cx="985" cy="180" r="84" fill="#FF2D20" fill-opacity="0.08" filter="url(#blur)"/>
+      <g class="pulse">
+        <!-- stylised stacked cubes -->
+        <g fill="none" stroke="#FF2D20" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M945 150 L985 128 L1025 150 L985 172 Z"/>
+          <path d="M945 150 L945 196 L985 218 L985 172"/>
+          <path d="M1025 150 L1025 196 L985 218"/>
+          <path d="M985 172 L1025 196" stroke-opacity="0.45"/>
+          <path d="M1025 196 L1045 184 L1045 230 L1005 252 L985 240" stroke-opacity="0.75"/>
+        </g>
+      </g>
+      <text x="985" y="345" class="tag" fill="#8b8b99" text-anchor="middle">BUILD · SHIP · REPEAT</text>
+    </g>
+
+    <!-- equalizer bars -->
+    <g fill="#FF2D20" opacity="0.8">
+      <rect class="bar" x="720" y="290" width="6" height="24" rx="2" style="animation-delay:0s"/>
+      <rect class="bar" x="730" y="290" width="6" height="24" rx="2" style="animation-delay:.2s"/>
+      <rect class="bar" x="740" y="290" width="6" height="24" rx="2" style="animation-delay:.4s"/>
+      <rect class="bar" x="750" y="290" width="6" height="24" rx="2" style="animation-delay:.6s"/>
+      <rect class="bar" x="760" y="290" width="6" height="24" rx="2" style="animation-delay:.8s"/>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#FF2D20" stroke-opacity="0.35"/>
+  </g>
+</svg>
